@@ -22,6 +22,7 @@
 
 .header__links-list {
   display: flex;
+  margin-top: -6px;
   gap: 12px;
   list-style: circle inside;
   font-size: 18px;
@@ -49,6 +50,7 @@
 .header__address {
   justify-self: end;
   width: 215px;
+  margin-top: -6px;
   margin-right: 24px;
 }
 
@@ -80,7 +82,7 @@
   font-size: 96px;
   font-weight: bold;
   line-height: 136px;
-  letter-spacing: 30px;
+  letter-spacing: 33px;
   text-transform: uppercase;
 }
 
@@ -93,12 +95,12 @@
 }
 
 .aligned-text_center {
-  margin-right: -30px;
+  margin-right: -33px;
   text-align: center;
 }
 
 .aligned-text_right {
-  margin-right: -30px;
+  margin-right: -33px;
   text-align: right;
 }
 
@@ -111,7 +113,7 @@
 .cover__description-text {
   font-size: 22px;
   text-transform: uppercase;
-  word-spacing: 16px;
+  word-spacing: 19px;
 }
 
 .bet-button {
@@ -125,11 +127,11 @@
 }
 
 .lots {
-  padding: 80px 64px;
+  padding: 180px 64px 80px;
 }
 
 .lots__heading {
-  margin-bottom: 40px;
+  margin-bottom: 27px;
   font-size: 40px;
   text-transform: uppercase;
 }
@@ -143,7 +145,7 @@
 }
 
 .lots__card-list-item {
-  min-height: 600px;
+  min-height: 595px;
 }
 
 .card-link {
@@ -160,8 +162,8 @@
   gap: 24px;
   box-sizing: border-box;
   height: 100%;
-  min-height: 600px;
-  padding: 40px 40px 56px;
+  min-height: 595px;
+  padding: 48px 40px 56px;
   color: #fff;
   background-position: center;
   background-size: cover;
@@ -191,9 +193,9 @@
 }
 
 .card__title {
-  font-size: 24px;
+  font-size: 22px;
   font-weight: bold;
-  line-height: 1.1;
+  line-height: 1.2;
   text-transform: uppercase;
   text-decoration: underline;
 }
@@ -217,7 +219,7 @@
   grid-template-columns: 328px 690px;
   column-gap: 28px;
   align-items: start;
-  padding: 80px 27px;
+  padding: 72px 27px 80px;
 }
 
 .about__column {
@@ -229,8 +231,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  align-self: start;
-  justify-self: center;
+  align-self: center;
   width: 240px;
   height: 240px;
   border-radius: 50%;
@@ -244,8 +245,8 @@
 .about__title {
   display: flex;
   align-items: center;
-  min-height: 240px;
-  margin-bottom: 8px;
+  min-height: 250px;
+  margin-bottom: -2px;
   font-size: 36px;
   font-weight: bold;
   text-transform: uppercase;
